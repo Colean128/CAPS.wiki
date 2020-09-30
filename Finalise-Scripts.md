@@ -1,6 +1,7 @@
 This page lists all finalise scripts.
 
 # List
-* `gnome` - GNOME desktop environment.
-* `kde-plasma` - KDE Plasma desktop environment.
-* `xfce` - XFCE desktop environment.
+* `gnome` - GNOME desktop environment. Uses GDM.
+* `kde-plasma` - KDE Plasma desktop environment. Uses SDDM.
+* `xfce` - XFCE desktop environment. Uses SDDM.
+* `sddm` - SDDM with Xorg. Good for those who want to install their own DE or WM.
