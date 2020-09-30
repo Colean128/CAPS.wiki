@@ -1,7 +1,4 @@
 This page is for help on install-part1.sh
-INSTALLDRIVE=/dev/sda
-INSTALLPARTITION=/dev/sda1
-KERNEL=linux
 
 ## Note
 My scripts automatically provision the system with one partition for data and no swap, you will have to add swap if you want it, it may interfere with the GRUB bootloader.
